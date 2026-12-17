@@ -10,6 +10,7 @@ const photos=[
 ["ElephantsTrunk.jpg","Elephant’s Trunk Nebula (IC 1396)","Bortle 8.\n11 hours total exposure."],
 ["eastern-veil.jpg","The Eastern Veil nebula (NGC 6992)","2024 Bortle 8.\n11 hours total exposure."],
 ["horsehead-flame.jpg","Horsehead and Flame nebulae (B33 & NGC 2024)","2023 Bortle 8.\n6 hours total exposure."],
+["Triov3.jpg","IC 410 Tadpole nebula,","28 hours Bortle 8."],
 ["LION.jpg","Lion nebula (SH2-132)","2024, Bortle 8.\n98 hours total exposure."],
 ["orion.jpg","Great Orion & Running man nebulae (M42 - M43)","2024 Bortle 8.\n19 hours total exposure."],
 ["triangulum.jpg","Triangulum Galaxy (M33)","2024 Bortle 2.\n3 hours total exposure."],
